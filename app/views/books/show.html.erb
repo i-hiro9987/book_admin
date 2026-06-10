@@ -1,0 +1,16 @@
+<h1><%= @book.name %></h1>
+
+<dl>
+  <dt>Price:</dt>
+  <dd><%= @book.price %> yen</dd>
+
+  <dt>Published on:</dt>
+  <dd><%= @book.published_on %></dd>
+
+  <dt>Sales Status:</dt>
+  <dd><%= @book.sales_status %></dd>
+
+  <dt>Publisher:</dt>
+  <dd><%= @book.publisher&.name %></dd>
+</dl>
+
